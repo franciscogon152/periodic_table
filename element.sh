@@ -15,4 +15,4 @@ if [[ -z $ELEMENT ]]; then
 fi
 
 IFS="|" read ATOMIC_NUMBER NAME SYMBOL MASS MELT BOIL TYPE <<< "$ELEMENT"
-echo "The element with atomic number $ATOMIC_NUMBER is $NAME ($SYMBOL). It's a $TYPE, with a mass of $MASS amu. $NAME has a melting point of $MELT celsius and a boiling point of $BOIL celsius."
+echo "The element with atomic number $ATOMIC_NUMBER is $NAME ($SYMBOL). It's a $TYPE, with a mass of $MASS amu. $NAME has a melting point of $MELT celsius and a boiling point of $BOIL celsius."# Validación de argumentos
